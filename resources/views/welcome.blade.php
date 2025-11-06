@@ -662,15 +662,10 @@
 
 <body>
   <!-- ===== NAVBAR ===== -->
-<nav class="navbar">
-  <div class="logo">klug</div>
-  <ul>
-    <li><a href="index.html" class="active">Home</a></li>
-    <li><a href="tentang.html">Tentang Kami</a></li>
-    <li><a href="#layanan">Layanan Kami</a></li>
-    <li><a href="#artikel">Artikel</a></li>
-    <li><a href="#hubungi">Hubungi Kami</a></li>
-  </ul>
+<body>
+  @include('layouts.navbar')
+
+  <section class="hero">
   <div class="right-section">
     <div class="search-box">
       <i class="fa-solid fa-magnifying-glass"></i>
